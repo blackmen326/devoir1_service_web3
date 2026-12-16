@@ -12,5 +12,5 @@ spring:
       hibernate:
         ddl-auto: none
 
-  server:
+server:
     port: 8090
