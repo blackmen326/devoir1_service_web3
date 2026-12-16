@@ -6,6 +6,8 @@ import org.springframework.web.bind.annotation.RestController;
 import sn.ept.edu.milia2.devoir.entities.Produit;
 import sn.ept.edu.milia2.devoir.services.ProduitService;
 
+import sn.ept.edu.milia2.devoir.dto.StockProduitDto;
+
 import java.util.List;
 
 @RestController
@@ -21,5 +23,10 @@ public class ProduitController {
     @GetMapping
     public List<Produit> getAllProduits() {
         return produitService.getAllProduits();
+    }
+
+    @GetMapping("/stock")
+    public List<StockProduitDto> getStockRestantParProduit() {
+        return produitService.getStockRestantParProduit();
     }
 }
