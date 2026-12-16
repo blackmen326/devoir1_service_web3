@@ -26,17 +26,8 @@ public class Magasin {
     @Column(name = "EMAIL")
     private String email;
 
-    @Column(name = "ADRESSE")
-    private String adresse;
-
-    @Column(name = "VILLE")
-    private String ville;
-
-    @Column(name = "ETAT", length = 25)
-    private String etat;
-
-    @Column(name = "CODE_ZIP", length = 5)
-    private String codeZip;
+    @Embedded
+    private Adresse adresse;
 
     @OneToMany
     @JoinColumn(name = "MAGASIN_ID")

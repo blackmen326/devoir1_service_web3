@@ -17,20 +17,10 @@ public class Client extends Personne {
     @Column(name = "ID", nullable = false)
     private Integer id;
 
-    @Column(name = "ADRESSE")
-    private String adresse;
-
-    @Column(name = "VILLE", length = 50)
-    private String ville;
-
-    @Column(name = "ETAT", length = 25)
-    private String etat;
-
-    @Column(name = "CODE_ZIP", length = 5)
-    private String codeZip;
 
     @OneToMany(mappedBy = "client")
     private Set<Commande> commandes = new LinkedHashSet<>();
 
-
+    @Embedded
+    private Adresse adresse;
 }
