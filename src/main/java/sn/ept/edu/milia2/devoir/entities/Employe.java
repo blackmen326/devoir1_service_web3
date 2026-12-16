@@ -13,23 +13,11 @@ import java.util.Set;
 @Setter
 @Entity
 @Table(name = "employe")
-public class Employe {
+public class Employe extends Personne {
     @Id
     @Column(name = "ID", nullable = false)
     private Integer id;
-
-    @Column(name = "PRENOM", nullable = false, length = 50)
-    private String prenom;
-
-    @Column(name = "NOM", nullable = false, length = 50)
-    private String nom;
-
-    @Column(name = "EMAIL", nullable = false)
-    private String email;
-
-    @Column(name = "TELEPHONE", length = 25)
-    private String telephone;
-
+    
     @Column(name = "ACTIF", nullable = false)
     private Byte actif;
 
