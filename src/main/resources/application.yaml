@@ -3,14 +3,15 @@ spring:
     name: devoir
 
   datasource:
-    url: jdbc:mysql://localhost:3306/vente
+    url: jdbc:mysql://localhost:3306/production
     username: ${DB_USER}
     password: ${DB_PWD}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
-    jpa:
-      hibernate:
-        ddl-auto: none
+  jpa:
+    hibernate:
+      ddl-auto: none
 
 server:
     port: 8090
+
